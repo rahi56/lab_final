@@ -1,0 +1,6 @@
+<!-- src/main/webapp/WEB-INF/web.xml -->
+<web-app>
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+</web-app>
